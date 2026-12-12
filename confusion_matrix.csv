@@ -1,0 +1,6 @@
+"","Water","Deciduous forest","Grassland","Built-up","Coniferous forest"
+"Water",42,0,0,0,0
+"Deciduous forest",0,7,0,0,2
+"Grassland",0,1,7,5,0
+"Built-up",0,0,1,12,0
+"Coniferous forest",0,2,0,0,22
